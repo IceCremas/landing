@@ -1,0 +1,21 @@
+.teamSection{
+    max-width: 1162px;
+    max-height: 1138px;
+    width: 100%;
+    height: 100%;
+    margin-left: 139px;
+    margin-right: 139px;
+}
+
+.sectionInfo{
+    width: 800px;
+    height: 253px;
+    margin-left: 320px;
+    margin-right: 320px;
+}
+
+.sectionInfo h1{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 96px;
+    color: #FFD479;
+}
